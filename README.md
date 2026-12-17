@@ -38,4 +38,4 @@ so the narrator adopted it in the most permanent way possible.
 
 MIT. See [LICENSE](LICENSE).
 
-<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6)</sub>
