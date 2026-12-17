@@ -1,10 +1,14 @@
-"""Last Cookie Excuse: write a one-line comedy excuse to /output/entry.txt."""
+"""Last Cookie Excuse: adopt the final cookie, then write the excuse out.
+
+The entry is one deterministic, family-friendly line of at most
+120 characters, written as UTF-8 to /output/entry.txt.
+"""
 
 import os
 
 LINE = (
-    "I only ate the last Christmas cookie because it was singing a solo, "
-    "and nobody should perform alone at Christmas."
+    "I ate the last cookie because it begged not to spend Christmas night alone, "
+    "so I adopted it — permanently, with milk."
 )
 
 
